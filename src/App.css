@@ -1,0 +1,39 @@
+.ima{
+    border: 2px solid green;
+    margin: 3px;
+    padding: 8px;
+    text-align: center;
+    border-radius: 8px;
+}
+.divide{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.width_1{
+    width:40% ;
+}
+.store{
+    border: 2px solid green;
+    padding: 6px;
+    background-color: aqua;
+    color: red;
+    border-radius: 8px;
+}
+.store_2{
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    margin-top: 15px;
+    padding: 4px;
+    width: 100%;
+    background-color: fuchsia;
+    color: blue;
+    font-size:larger;
+    border-radius: 8px;
+
+}
+.card:hover{
+    background-color: greenyellow;
+    color: red;
+}
